@@ -1,83 +1,53 @@
 # Francisco Mustico
 
-**Software Engineering Student @ Lawrence Technological University**  
-📍 Southfield, MI | 🎓 Expected Graduation: May 2027 | 📊 GPA: 4.0/4.0
+**Backend-focused software engineer working in C#/.NET and PostgreSQL**
 
----
+I build and maintain production software for battery manufacturing and diagnostics at TWIG Power while completing a B.S. in Computer Science at Lawrence Technological University.
 
-## 💼 Professional Experience
+**Available full-time from May 2027** for backend, full-stack, and application development roles in the U.S. and Europe. Italian (EU) citizen, based in Southfield, Michigan.
 
-### Software Engineering Intern — TWIG Power
-**Novi, MI | May 2025 – Present**
+[Portfolio](https://www.franciscomustico.com/) | [LinkedIn](https://www.linkedin.com/in/francisco-mustico/) | [Email](mailto:franciscomustico@gmail.com) | Résumé: [US Letter](https://www.franciscomustico.com/assets/Francisco-Mustico-Resume-US-Letter.pdf) / [A4](https://www.franciscomustico.com/assets/Francisco-Mustico-Resume-A4.pdf)
 
-Architecting and deploying production-grade software solutions for battery manufacturing systems using **C#**, **.NET**, and **PostgreSQL**.
+## Experience
 
-**Impact & Achievements:**
-- Designed and implemented a Windows Forms application to digitize the **Battery Module Assembly (BMA)** process, increasing traceability by **700%** for 30+ operators
-- Built high-speed serial number lookup tool that eliminated the need for physical module disassembly during compliance audits
-- Deployed touchscreen tablet workstations with real-time PostgreSQL connectivity, enabling on-site data access across manufacturing floor
-- Developed full repair ticketing system for QA tracking, achieving **100% reduction in paper-based workflows**
-- Selected, configured, and deployed dedicated Windows Server hosting PostgreSQL for centralized 24/7 access and version-controlled persistent storage
+### Software Engineering Intern, TWIG Power
+*May 2025 – Present | Novi, MI*
 
----
+- **Manufacturing traceability:** Independently built and deployed a C#/.NET Windows Forms application to 16+ production workstations, replacing paper logs with serial-level component lookup in PostgreSQL. [Case study](https://www.franciscomustico.com/work/manufacturing-operations/)
+- **Commercial diagnostic software:** Maintain and extend a commercially deployed C#/.NET application that communicates with hardware over CAN, XCP, and UDS. Migrated it from .NET 6 to .NET 11. [Case study](https://www.franciscomustico.com/work/commercial-diagnostic-software/)
+- **Internal web application:** Architected an ASP.NET Core and PostgreSQL application with OAuth 2.0, authorization, rate limiting, logging, and automated issue creation through the GitHub REST API. [Case study](https://www.franciscomustico.com/work/internal-web-application/)
+- **Infrastructure:** Initiated, deployed, and administer the Windows Server environment that hosts internal applications and PostgreSQL databases, including backups and restore testing. [Case study](https://www.franciscomustico.com/work/centralized-infrastructure/)
+- **Mobile:** Sole developer of a Flutter application for Android and iOS with BLE/GATT connectivity and real-time telemetry decoding. [Case study](https://www.franciscomustico.com/work/connected-device-mobile/)
 
-### Lead Computer Science Tutor — LTU Student Success Center
-**March 2025 – Present**
+### Lawrence Technological University
+*Southfield, MI*
 
-Leading tutoring sessions in **Python**, **C++**, **Java**, **SQL**, **Data Structures**, and **Discrete Mathematics**.
+- **Library Systems Administrator** (Sep 2026 – Present): Maintain library web systems, troubleshoot EZproxy access, and assess a Bootstrap 5 migration.
+- **Lead Computer Science Tutor** (Mar 2025 – Present): Coordinate peer tutors and teach data structures, algorithms, discrete mathematics, SQL, and object-oriented programming.
 
-- Developed recursive algorithm and sorting walkthroughs that improved student comprehension and exam performance
-- Provide individualized support for algorithm design, debugging, and software engineering best practices
+## Projects
 
----
+My professional code is proprietary, so the case studies above describe that work. The public repositories below are coursework.
 
-## 🚀 Featured Projects
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Simple Web Server](https://github.com/FranMustico/Simple-Web-Server-Project) | HTTP file serving with path-traversal protection, content-type resolution, and explicit error responses | C#, ASP.NET Core |
+| [Reliable Transport Protocol](https://github.com/FranMustico/reliable-transport-protocol) | Go-Back-N sender and receiver with checksums, cumulative ACKs, and timeout retransmission, written against J. F. Kurose's network emulator | C |
+| [JavaMart](https://github.com/FranMustico/JavaMart) | Desktop store management with GUI and console modes, discount and tax rules, invoicing, and file persistence | Java, Swing |
 
-### **Internal Assembly Tool** | [C#, .NET, PostgreSQL]
-Production-deployed digitization suite for TWIG Power's battery manufacturing workflow. Includes BMA tracking, repair ticketing, and serial number traceability tools deployed across departments via touchscreen tablet workstations.
+**In development: [LTU Unified Campus Experience](https://www.franciscomustico.com/work/ltu-unified-campus-experience/)** (senior capstone, sole developer). A campus platform for announcements, events, and information across seven university departments. Requirements and architecture were completed in Fall 2026; implementation is scheduled for Spring 2027 with Flutter, ASP.NET Core, and PostgreSQL.
 
-### **JavaMart** | [Java]
-Retail simulation application with dynamic discount engine, customer record management, tax calculation system, and automated invoice generation with TXT-based I/O synchronization.
+## Technical Skills
 
-### **ArmCar AI** | [Arduino, Python, YOLOv4, HTML/CSS/JS]
-Autonomous robotic arm and vehicle with object detection, obstacle avoidance, and manipulation capabilities. Web-based control interface for remote operation and real-time telemetry.
+- **Languages:** C#, SQL, Java, Dart, Python, C++, JavaScript
+- **Backend and data:** .NET, ASP.NET Core, REST APIs, PostgreSQL
+- **Applications:** Windows Forms, Flutter, HTML, CSS, Bootstrap
+- **Infrastructure and security:** Windows Server, Ubuntu Linux, DNS, PKI/TLS, OAuth 2.0, firewalls
+- **Device communication:** BLE/GATT, CAN, XCP, UDS
 
-### **MathAid** | [Python, Pandas]
-Adaptive educational platform for SAT/PAA mathematics preparation with 150+ question sets, real-time performance tracking, and personalized learning recommendations.
+## Education
 
----
+**B.S. in Computer Science, Software Engineering Concentration**, Lawrence Technological University\
+Expected April 2027 | GPA 3.98/4.00 | Dean's List, all semesters | Varsity golf
 
-## 🛠️ Technical Skills
-
-**Languages**  
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Frameworks & Tools**  
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-**Core Competencies**  
-Object-Oriented Programming • Algorithms & Data Structures • System Architecture Design • Database Management • Software Documentation • Windows Forms Development • Version Control
-
-**Languages**  
-English (Native) • Spanish (Fluent) • French (Conversational)
-
----
-
-## 📫 Connect With Me
-
-- **Email:** [franciscomustico@gmail.com](mailto:franciscomustico@gmail.com)
-- **Website:** [franciscomustico.com](https://franciscomustico.com)
-- **LinkedIn:** [linkedin.com/in/francisco-mustico](https://linkedin.com/in/francisco-mustico)
-
----
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-mustico/)
+**Spoken languages:** English (native), Spanish (native), French (intermediate)
